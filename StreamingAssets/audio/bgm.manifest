@@ -1,0 +1,21 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.12f1
+CRC: 3740897303
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a80a4917f0cd2e6ea19f0a94f5710b1b
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 9a2ca7bdbd1871f7131daf57de908e0c
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 754f32ebfcf7ff0d3cb61ad2d0df768e
+HashAppended: 0
+ClassTypes:
+- Class: 83
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/BGM/YUYU0.mp3
+Dependencies: []
